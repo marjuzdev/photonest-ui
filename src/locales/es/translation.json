@@ -1,0 +1,73 @@
+{
+    "navigation": {
+        "home": "Inicio",
+        "collection": "Colección",
+        "information": "Información",
+        "all_photos": "Todas las Fotos",
+        "about": "Acerca de"
+    },
+    "home": {
+        "featured_destination": "Destino Destacado",
+        "explore_destination": "Explorar Destino",
+        "curated_selection": "Selección Curada",
+        "discover_world": "Descubre \nEl Mundo",
+        "full_collection": "Colección Completa",
+        "preparing": "Preparando la próxima aventura..."
+    },
+    "destination": {
+        "destination_label": "Destino",
+        "history": "Historia",
+        "why_visit": "Por Qué Visitar"
+    },
+    "gallery": {
+        "archive": "Archivo",
+        "world_gallery": "Galería Mundial",
+        "all_destinations": "Todos los Destinos"
+    },
+    "footer": {
+        "rights_reserved": "Todos los Derechos Reservados.",
+        "created_by": "Creado por",
+        "philosophy": "Filosofía"
+    },
+    "photographer": {
+        "name": "Wanderlust Chronicles",
+        "tagline": "Descubriendo el Alma del Mundo",
+        "bio": "Un viaje a través de los rincones ocultos de nuestro planeta. Desde las calles neón de Tokio hasta los fiordos helados de Noruega, capturamos la esencia de destinos que inspiran y transforman.",
+        "biography": {
+            "philosophy": "Viajar no es solo ver nuevos lugares, es sentirlos. Creemos en la exploración inmersiva que va más allá de las guías turísticas para encontrar el corazón palpitante de cada cultura.",
+            "background": "Iniciado como un blog de mochileros en 2018, Wanderlust Chronicles ha evolucionado hacia una guía visual curada para el explorador moderno.",
+            "experience": "Nuestro equipo ha visitado más de 50 países, documentando paisajes, culturas y las historias de las personas que encontramos en el camino.",
+            "currentFocus": "Actualmente documentando las joyas ocultas del este de Asia y la belleza cruda de los paisajes nórdicos."
+        },
+        "clients": {
+            "travel_partners": "Socios de Viaje",
+            "publications": "Publicaciones"
+        },
+        "contact": {
+            "direct_channel": "Canal Directo",
+            "available_message": "Disponible para colaboraciones digitales inmersivas e instalaciones de bellas artes."
+        },
+        "sections": {
+            "philosophy": "Filosofía",
+            "manifest": "Manifiesto Interno",
+            "background": "Antecedentes",
+            "experience": "Experiencia",
+            "current_focus": "Enfoque Actual",
+            "recent_collaborations": "Colaboraciones Recientes"
+        }
+    },
+    "destinations": {
+        "kyoto": {
+            "title": "Kioto, Japón",
+            "description": "La capital cultural de Japón, donde las tradiciones antiguas se mezclan perfectamente con la vida moderna.",
+            "history": "Durante más de 1.000 años, Kioto sirvió como la capital imperial de Japón. Alberga más de 2.000 templos y santuarios, incluidos 17 sitios del Patrimonio Mundial de la UNESCO. A diferencia de Tokio, Kioto escapó de gran parte de la destrucción de la Segunda Guerra Mundial, conservando sus calles históricas (machiya) y su atmósfera.",
+            "why_visit": "Kioto ofrece un escape sereno al pasado de Japón. Desde el icónico Santuario Fushimi Inari hasta los bosques de bambú de Arashiyama, es un lugar para reflexionar y encontrar la paz. Los cambios estacionales, especialmente los cerezos en flor en primavera y las hojas rojas en otoño, son impresionantes."
+        },
+        "iceland": {
+            "title": "Islandia",
+            "description": "Una tierra de fuego y hielo, donde paisajes dramáticos forjan una aventura inolvidable.",
+            "history": "Poblada por vikingos en el siglo IX, Islandia es una tierra geológicamente joven formada por erupciones volcánicas. Su historia es una saga de supervivencia contra elementos duros, patrimonio cultural distinto y una profunda conexión con la naturaleza y el folclore.",
+            "why_visit": "Islandia es un paraíso para los fotógrafos. Sea testigo de la aurora boreal, cascadas masivas como Skógafoss, playas de arena negra en Reynisfjara y glaciares azules. Es crudo, salvaje e increíblemente hermoso."
+        }
+    }
+}
