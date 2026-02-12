@@ -32,12 +32,12 @@
     "photographer": {
         "name": "Wanderlust Chronicles",
         "tagline": "Descubriendo el Alma del Mundo",
-        "bio": "Un viaje a través de los rincones ocultos de nuestro planeta. Desde las calles neón de Tokio hasta los fiordos helados de Noruega, capturamos la esencia de destinos que inspiran y transforman.",
+        "bio": "Un viaje visual que comenzó en los paisajes vibrantes de Colombia y se expandió al mundo. Capturamos la esencia de destinos que inspiran, conectando culturas a través de la lente.",
         "biography": {
             "philosophy": "Viajar no es solo ver nuevos lugares, es sentirlos. Creemos en la exploración inmersiva que va más allá de las guías turísticas para encontrar el corazón palpitante de cada cultura.",
-            "background": "Iniciado como un blog de mochileros en 2018, Wanderlust Chronicles ha evolucionado hacia una guía visual curada para el explorador moderno.",
-            "experience": "Nuestro equipo ha visitado más de 50 países, documentando paisajes, culturas y las historias de las personas que encontramos en el camino.",
-            "currentFocus": "Actualmente documentando las joyas ocultas del este de Asia y la belleza cruda de los paisajes nórdicos."
+            "background": "Lo que comenzó en 2018 como un proyecto para documentar la biodiversidad y tradiciones de Colombia, se ha transformado en una plataforma global de narración visual.",
+            "experience": "Desde la Amazonía hasta los Alpes, nuestro equipo ha recorrido más de 50 países, llevando siempre consigo la pasión por descubrir historias auténticas y conectar con comunidades locales.",
+            "currentFocus": "Actualmente expandiendo nuestros horizontes hacia Asia y los países nórdicos, sin olvidar nuestras raíces y el compromiso con las historias no contadas."
         },
         "clients": {
             "travel_partners": "Socios de Viaje",
@@ -45,7 +45,7 @@
         },
         "contact": {
             "direct_channel": "Canal Directo",
-            "available_message": "Disponible para colaboraciones digitales inmersivas e instalaciones de bellas artes."
+            "available_message": "Enfocados en documentar la riqueza cultural del mundo y empoderar a las comunidades locales a través de la narrativa visual."
         },
         "sections": {
             "philosophy": "Filosofía",

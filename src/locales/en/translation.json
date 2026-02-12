@@ -32,12 +32,12 @@
     "photographer": {
         "name": "Wanderlust Chronicles",
         "tagline": "Discovering the Soul of the World",
-        "bio": "A journey through the hidden corners of our planet. From the neon streets of Tokyo to the icy fjords of Norway, we capture the essence of destinations that inspire and transform.",
+        "bio": "A visual journey that began in the vibrant landscapes of Colombia and expanded to the world. We capture the essence of inspiring destinations, connecting cultures through the lens.",
         "biography": {
             "philosophy": "Travel is not just about seeing new places, but about feeling them. We believe in immersive exploration that goes beyond the guidebooks to find the beating heart of every culture.",
-            "background": "Started as a solo backpacking blog in 2018, Wanderlust Chronicles has evolved into a curated visual guide for the modern explorer.",
-            "experience": "Our team has visited over 50 countries, documenting landscapes, cultures, and the stories of the people we meet along the way.",
-            "currentFocus": "Currently documenting the hidden gems of East Asia and the raw beauty of the Nordic landscapes."
+            "background": "What started in 2018 as a project to document Colombia's biodiversity and traditions has transformed into a global platform for visual storytelling.",
+            "experience": "From the Amazon to the Alps, our team has traveled to over 50 countries, always carrying the passion for discovering authentic stories and connecting with local communities.",
+            "currentFocus": "Currently expanding our horizons to Asia and the Nordic countries, without forgetting our roots and commitment to untold stories."
         },
         "clients": {
             "travel_partners": "Travel Partners",
@@ -45,7 +45,7 @@
         },
         "contact": {
             "direct_channel": "Direct Channel",
-            "available_message": "Available for immersive digital collaborations and fine art installations."
+            "available_message": "Focused on documenting the cultural richness of the world and empowering local communities through visual storytelling."
         },
         "sections": {
             "philosophy": "Philosophy",
