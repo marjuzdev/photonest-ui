@@ -20,6 +20,10 @@ export interface PhotographerProfile {
   tagline: string;
   biography: BiographyContent;
   contact: ContactInfo;
+  socials?: {
+    instagram?: string;
+    twitter?: string;
+  };
   clients: ClientCategory[];
   portraitImage: {
     src: string;

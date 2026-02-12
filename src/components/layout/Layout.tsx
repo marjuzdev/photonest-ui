@@ -4,6 +4,8 @@ import { cn } from "@/lib/utils";
 import { useTranslation } from "react-i18next";
 import i18n from "@/i18n";
 import { motion } from "framer-motion";
+import { Instagram, Twitter } from "lucide-react";
+import { usePortfolio } from "@/context/PortfolioContext";
 
 interface LayoutProps {
   children: ReactNode;
@@ -12,6 +14,7 @@ interface LayoutProps {
 
 export function Layout({ children, fullPage = false }: LayoutProps) {
   const { t } = useTranslation();
+  const { photographer } = usePortfolio();
 
   return (
     <div className="w-full min-h-screen bg-background selection:bg-accent/20 selection:text-accent flex flex-col items-center">
@@ -25,7 +28,31 @@ export function Layout({ children, fullPage = false }: LayoutProps) {
         )}>
           {children}
         </main>
-        <footer className="mt-12 py-6 border-t border-border/40 flex flex-col sm:flex-row justify-between items-end sm:items-center gap-4 text-[9px] uppercase tracking-widest text-muted-foreground">
+        <footer className="mt-12 py-6 border-t border-border/40 flex flex-col sm:flex-row justify-between items-center gap-4 text-[9px] uppercase tracking-widest text-muted-foreground">
+          <div className="flex items-center gap-6">
+            {photographer?.socials?.instagram && (
+              <a
+                href={photographer.socials.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-foreground transition-colors p-2 -m-2"
+                aria-label="Instagram"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+            )}
+            {photographer?.socials?.twitter && (
+              <a
+                href={photographer.socials.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-foreground transition-colors p-2 -m-2"
+                aria-label="Twitter"
+              >
+                <Twitter className="w-4 h-4" />
+              </a>
+            )}
+          </div>
           <div className="flex flex-col sm:flex-row items-end sm:items-center gap-2 sm:gap-6">
             <span className="font-serif text-foreground tracking-widest">{t('photographer.name')}</span>
             <span className="hidden sm:inline text-border/40">|</span>
